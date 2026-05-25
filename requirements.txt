@@ -1,0 +1,9 @@
+pandas
+numpy
+tqdm
+scipy
+matplotlib
+seaborn
+wget
+requests
+astropy
